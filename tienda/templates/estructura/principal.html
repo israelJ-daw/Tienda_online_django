@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% block titulo %}
+        <title>Mi Tienda Online</title>
+    {% endblock %}
+
+    {% load django_bootstrap5 %}
+    {% bootstrap_css %}
+</head>
+<body>
+
+    {% include "estructura/menu.html" %}
+
+    <div class="container mt-4">
+        {% block contenido %}
+        {% endblock %}
+    </div>
+
+    {% include "estructura/pie.html" %}
+    
+</body>
+</html>

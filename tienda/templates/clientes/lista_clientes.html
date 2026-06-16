@@ -1,0 +1,13 @@
+{% extends "estructura/principal.html" %}
+
+{% block contenido%}
+{% for cliente in clientes %}
+
+    {% include "clientes/clientes.html" %}
+
+{% empty %}
+
+<p>No existen clientes</p>
+
+{% endfor %}
+{% endblock %}
