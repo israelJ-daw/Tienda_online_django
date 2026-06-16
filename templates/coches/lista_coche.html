@@ -1,0 +1,15 @@
+{% extends "estructura/principal.html" %}
+
+{% block contenido%}
+{% for coche in coches %}
+
+    {% include "coches/coches.html" %}
+
+    <a class = "btn btn-outline-primary" href= "{% url 'coche_detalle' coche.id %}">Mas Informacion</a>
+
+{% empty %}
+
+<p>No existen coches</p>
+
+{% endfor %}
+{% endblock %}
